@@ -2,6 +2,430 @@
  "month": "2026-12",
  "days": [
   {
+   "date": "2026-12-25",
+   "updated_at": "2026-12-25T12:30:18+00:00",
+   "markets": [
+    {
+     "key": "sp500",
+     "label": "S&P 500",
+     "category": "actions",
+     "currency": "USD",
+     "price": 7430.93,
+     "change_pct": 0.71,
+     "ok": true
+    },
+    {
+     "key": "cac40",
+     "label": "CAC 40",
+     "category": "actions",
+     "currency": "EUR",
+     "price": 8382.2,
+     "change_pct": 0.32,
+     "ok": true
+    },
+    {
+     "key": "immobilier",
+     "label": "Immobilier (ETF VNQ)",
+     "category": "immobilier",
+     "currency": "USD",
+     "price": 98.04,
+     "change_pct": 1.15,
+     "ok": true
+    },
+    {
+     "key": "or",
+     "label": "Or (kilo)",
+     "category": "or",
+     "currency": "USD",
+     "price": 117398.45,
+     "change_pct": 0.91,
+     "ok": true
+    },
+    {
+     "key": "btc",
+     "label": "Bitcoin",
+     "category": "crypto",
+     "currency": "USD",
+     "price": 50335,
+     "change_pct": 4.12,
+     "ok": true
+    },
+    {
+     "key": "eth",
+     "label": "Ethereum",
+     "category": "crypto",
+     "currency": "USD",
+     "price": 1611.96,
+     "change_pct": 3.07,
+     "ok": true
+    }
+   ],
+   "news": {
+    "declarations": [
+     {
+      "id": "b41b3cfa4fd4",
+      "title": "« Le marché obligataire rappelle à Donald Trump que le prix de l’argent ne se décrète pas » - Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcXlrMmtDNHJJMTVuOGdIQ01yYVFUSEJXWkUzeWZhUXo3QUdQeWtpODZNLVloQ3NTRzl6ekdpc2hRdDZiX0RNUFZKb3V5R2Q1cmxYYnhEUVhYc1BxMndyTzVtZUF2RDQ0Qm1Nc1plZEo2MHRxZUduRy03NEdGNF9MN1g5d09kNFFMT2I1VC0xOEFDVGxxY2ZPODlmaFZkVFNMTmNkb0NHU0lPZzQ5S2VnZC12YVBCdFRRNndCYkFJaHl3bUpfS3REdDNRUUV4dmdOczJwZ0dsXzcybmYwUFBTblNqMTFXd3hB?oc=5",
+      "source": "Le Monde.fr",
+      "published": "2026-09-21T07:00:00+00:00",
+      "query": "Trump économie marchés"
+     },
+     {
+      "id": "94a82566a01f",
+      "title": "La Fed maintient ses taux, Powell reste au conseil - Euronews.com",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUzJxRTZPQXNiUTVqQUMzcGFwRzZOaHVPbTRGdEFTTGNOTGlUZUpXUWY1OXVHQmY1RmFHS21wVmI4SHRCRXpLTzB6SFVDQTgycnFyX1Z6Rm01TmlPbW9ka0ZJVVN5eHhjT2hMQjZZUmxXdWh2YXFBbzhFTGVkT25uZjBkem1sUmVRanhENDd4V0xKOUdMc0FEUE9BVVFXOGdzU1k1cDR1eVludw?oc=5",
+      "source": "Euronews.com",
+      "published": "2026-04-29T07:00:00+00:00",
+      "query": "Jerome Powell Fed taux"
+     },
+     {
+      "id": "28488815292a",
+      "title": "Pressentie pour la présidence de la République, Christine Lagarde a été élue à un autre poste - Le HuffPost",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcGtZWEdCV1U1RjBWcVptS0NRdDN2OG4zU0hQcHNkMzVWWTNSX3oxQ1NlOGl1NG9lSDhrcU9XcU1TelVXM2pYTVBYMFJQbjZNTHRTUkg0SzhteUZzbW9XUHV3UFZrWUtuYVdkOUdkaklLZWtGU2MyWUhuMi1NV1EwWExGeUVVZWR4Q0hNdnpUMTdzMHVIWUQ5MllzSDBEWGRld2s5WDN2akdfV1Q1R3BLSHdoXzRsM09fOW5CTmpvMVBwTk5Rc2hKOHU3VzN3N3JqcHBtUFhuQS0yNWkxeGNNVGpNOG9jQUE?oc=5",
+      "source": "Le HuffPost",
+      "published": "2026-12-04T08:00:00+00:00",
+      "query": "Christine Lagarde BCE"
+     },
+     {
+      "id": "49c5fcd06ee4",
+      "title": "Larry Fink et l’IBIT : le fonds bitcoin de BlackRock perd 47 % en 2026 - CryptoTicker.io",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPckt6N25zMFJNZkZQWXBrOHVqaDlFeHJoY2gwVEhSX0ZyaWlXQTJfQk9XUU1PR1BDVmFTNENyY0Y1aHFzVEJqZVNVV1NOclRfR3ZZLUFMOFpVcjhYdjg2dFdSV2lNang1YWtudTBfckZxamU5YllpUmdxeENudXZCT3d4N0FxZw?oc=5",
+      "source": "CryptoTicker.io",
+      "published": "2026-12-20T11:26:27+00:00",
+      "query": "Larry Fink BlackRock"
+     },
+     {
+      "id": "29d306d5f77b",
+      "title": "Warren Buffett a changé la façon d’investir du Dr Leber - Gestion de Fortune",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcGJkVjk3dE5Vc2p4UlhmSG9rWDJheG9IUDZBRkJqaVM0NnQteThzSW93NHAyRHlvNGlYVW9VZ3RONTZqWU10MnQ5Nl9hQzMyWk9iM1lpakIzRS05Q3hBTlBacDVXRXBCX3ZSTndBbGtJUk9wek8tNlBGaUZkZTllcEdfSlpWUGtnbnNHRFlaMWUtSE9HcUdyUVZFLW5VVFRPLWdIMWFsVHphSl9xTHdjZEQwOVRjUHphaUtKS181TnVJUmk1WXNHOHM1ejlwejkyekdRWlVkc0RuZV9WcU9KYlpPOGg4dm5U?oc=5",
+      "source": "Gestion de Fortune",
+      "published": "2026-12-21T09:12:00+00:00",
+      "query": "Warren Buffett investissement"
+     },
+     {
+      "id": "92843c5e49c8",
+      "title": "Jamie Dimon affirme que l'économie américaine est forte mais signale des risques de guerre et d'inflation. - fr.qz.com",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbklZYnlNTHh1TFBHbm1sU0poTTE5QXlYN3k1bkVUekRxOTkwSWlYMlFuRmgyZm53SWhjMTRnLTA0NUREanlGSjk3c1g4SXlYOFYzaDh6QlhzWjVpNzl2UktNQ1ZHb1FOZVdQdkMtaWxUU21tT0J2My11TjlKRml5akl6WUs3TVRFbEVsWlVGVkk?oc=5",
+      "source": "fr.qz.com",
+      "published": "2026-10-19T07:00:00+00:00",
+      "query": "Jamie Dimon économie"
+     },
+     {
+      "id": "b4d028f8b6cf",
+      "title": "Donald Trump, un portefeuille « fort comme l'Amérique » qui défie les hausses de taux de la Réserve fédérale - Les Echos",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOb0pQcENLbHN4Sml6aUhMZDVwTDdLMWNHb2xPWWdGOG95Z1prNHF5SW02d1FjWm5HNi1BZUVNZWhEcmNsWlZhVi1lY3g1aHdBSGxVSi1abm9sY2FMT3Y3QTh3d1RfQmZyc0FWWWJMWXN3RjRkSkdVQURFaEYzR1p5aXBiUVJIcVFucC00R0tBNU9hUHdzcGUwZDRHRlZPQU9nWkNkX04zY1hrRHIwdDhKQUJUNzlpQkJya1RvYTk4ejUtcUI4ODdteXRhT1Fmc0ZyTjhqbVVsc0FQRTlNYjFvNWV5akFTZmo5RUNNa1hqT0VNa0dqXzd0RUk4M1pjUQ?oc=5",
+      "source": "Les Echos",
+      "published": "2026-10-15T07:00:00+00:00",
+      "query": "Trump économie marchés"
+     },
+     {
+      "id": "db1174f91ec8",
+      "title": "La Fed au défi de la Maison Blanche - La finance pour tous",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYXRCeVg2MF9KRmNERlJ1Yk51UjFKbnJkSkh3ck9fcGtfWWVwM1E4LW5ieVdxaXZvMDJUNUIyc3JqSF9ZV1ptVVBFa2Z6ZjlaTDB5cUtOUG5pQTYxYW1rOXRtd3MyZ2F3N0JqQjBUTElKSDgxem5mU05OTm1FdC13eG1fWWEzOVU0bWpyMnd0ckJ0TXJaUUxhZQ?oc=5",
+      "source": "La finance pour tous",
+      "published": "2026-09-08T07:00:00+00:00",
+      "query": "Jerome Powell Fed taux"
+     },
+     {
+      "id": "1468ad66e7b8",
+      "title": "La France laisse la présidence de la BCE à l'Espagne mais convoite un poste stratégique pour sa dette: Pablo Hernández de Cos succède à Christine Lagarde - BFM",
+      "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOWFUtYUFFbGx3ajItWnZReXlWSE1tWWJtS0lLVW93eG81VzZ6Ml9VTFIyVmRLdnk5LVZSRlhfWENMMEJObW1ZNm9MZXhhT2lCWFZmMy0td3Vic3dsVGVIS3RsQVJISDdvM2dFUVhydnJfbUtSZUc5VG5TQ0RNWmR2cWNxdldBd3JsVnpDc3hKOXZXbVdZMk94VlFoazhaVnRsdVd2a3E5YjV1cDVxOUpsVzFKWkFpUW5SZlV6Y2ExUEhydkZHMG9WdWlBYVllQ3J4MEExRHZkaDBzUE1iOXcyMlZGR01oY1N5c05GWjlveGJrSXNIM3VmZzlFVklYc0EtZGFrcGZ3LUxGbzVoVnNSYmhNOUJoVno1ODhwVk9PM2pURmVxYk44V0lmaFA4MzllRFo4SG0yZFdHZHZDblN2dnUwZTUyenpoYjJ4SmItbTJmUUE5WjljRXMtYWo0QQ?oc=5",
+      "source": "BFM",
+      "published": "2026-11-26T08:00:00+00:00",
+      "query": "Christine Lagarde BCE"
+     },
+     {
+      "id": "3f2ebd2330a2",
+      "title": "BlackRock veut faire sauter les verrous du financement de l’IA / - WanSquare",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPckx4UkFlMWVYLUw1RWh4eEVIVHotRVc2ZkhvSHRLSE9qYXl6dFhkY25uYmtXX0NPOVB2WDFfRk4zOFFuX010WVhQRl9GUWhTWEV2UnJWZ0JhaHZpSm03dmtnV1pLd2ZOSUhvdmFhXzRucVJ5NlRncWwwcXpKOWVoZUdabzg2ZER5WlZnbDJBTm8xODJwTXVQNzlhLWJWRkNPLThV?oc=5",
+      "source": "WanSquare",
+      "published": "2026-10-15T07:00:00+00:00",
+      "query": "Larry Fink BlackRock"
+     },
+     {
+      "id": "a2b851861ff3",
+      "title": "Investissements : pourquoi la méthode Warren Buffett a toujours fait ses preuves - Les Echos",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd1o3dXl4WUtBX3dMWWJUZDlBUWZ3T3NuVHpnNTR2N2NvWmZMTDI0R3o4cTZRdzhnQWpwNjBZQnhySEVjZmVNSDdneURCdXExWkYtZmZFYzAzWHRsN2FiVUQyb3FpZzE2cU1VQTVkZmNBelBpVTRySk1JWjE5TXRnTXd4aUhFMExqN2dWNEo1VEoyYkFDQVBBNDh1cWd5T3Z2M05qUml6cFIzUHFpakpGaktxODRDOVVLNGo0TDh6eEZldkJDU3ZhOFBZSy0xZW4yWWJfVzdQcUI1NkNvc0E?oc=5",
+      "source": "Les Echos",
+      "published": "2026-12-02T08:00:00+00:00",
+      "query": "Warren Buffett investissement"
+     },
+     {
+      "id": "bd2beec06008",
+      "title": "Il veut \"garantir la puissance du monde occidental pour les 250 prochaines années\": le patron de la plus grande banque américaine propose un immense accord entre l'Europe et les États-Unis - BFM",
+      "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxQQkE3cXZGYkFwUDZYVEtVRy0tRWlERHpWdUNsWnBmUFdXVVhjVTJpTk9oT1R3UWZ0RXh2ZVZOcElvRUtBSDBMUWFGOENWeWtwM1BQSmhjOGRnYmNDYmdIRTBGb2pQVzBpOW4yY0RfVWptLXpnaXU3c1pIMUNlelNYWEh1WXBVVWljV1k5SzRVZS10LWtVa0YzOVdNTUR5T2tGVTJ5d2NWampCcE5mZjJDZElhd2tzOHlGWW10eU8zUVUtblJRV0pQa0hZOWQ3UkNFQkwxYWJEbkFOV3h3NnloaHF3RmplZXNoNjlFaDQ5WDNqckl4ZGhUTlExNU00TVFPVnpTeEtyamVsUHV1czduSExJUkdMQ0Y0SDY5aXJHUHRna2V2WGZpM25NQnJfY0JHNmdKZlJiQ1JjZzQ0MHd3eXBWLTE3YWVGLUJQSS1ucVNaMy0yUXFQNkluWHlvWGFmWEgxN212RlJpeGQ1WHF2dm1NTWRZaFNtNl9DLUd1RXVPWWxF?oc=5",
+      "source": "BFM",
+      "published": "2026-09-30T07:00:00+00:00",
+      "query": "Jamie Dimon économie"
+     }
+    ],
+    "actions": [
+     {
+      "id": "9a4586fbe5f6",
+      "title": "Wall Street termine en hausse avant Noël - Investir Les Echos",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMzNSSHlOR2NqZ19JclZ0bVhjc09CWGlrOVJpNG1pMFlsd05HbXp5VVNFZ2VwWFZCZWpSd2lNcE9DemZ4UnZFZnlDRnZtZGNRRUF1ODY1UHZmdGo0UUp0a2REU0tRYjdXOEo5ZFJYc211cnJDX3ZQRG9RY0tTRzR6NG9lVXN2VmR0a0wzQmRPdkpKc29BdW1kWkhJaFh6SVh3RmRtQjZRbjY3dGt0b0N2dg?oc=5",
+      "source": "Investir Les Echos",
+      "published": "2026-12-24T18:13:12+00:00",
+      "query": "marchés actions bourse Wall Street"
+     },
+     {
+      "id": "401cb6416678",
+      "title": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
+      "source": "BFM Bourse",
+      "published": "2026-12-25T11:00:18+00:00",
+      "query": "CAC 40 bourse Paris"
+     },
+     {
+      "id": "e3b206157a54",
+      "title": "Marché : Une semaine de Noël sous haute tension en Bourse ? Deutsche Bank rappelle le terrible exemple de 2018 (Wall Street avait perdu plus de 7% sur les quatre séances précédant le 25 décembre) - BFM Bourse",
+      "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQelZINkxYSFE1VVRhaVNiWVpuVFN2b1NMUmh0WEtyMjVUbTdiRU1XeWxwQVgyWXB1RE9zaGM2bmRxMkRWSEptNnhkNDNwSDBKWUhHay1xT2ltU29mcnZEc0lGUkdOLXkxZkxoaWQ4YmRxb3JBQU1RY2c2ZGYzR3dxSzBIUUZhRzRjRHJPU1VEQ2hBdG5IemtiSzdUWFdyTDdjeDJGdlQwUlJfcHdhMl9yRVc5a3pQdmpMcWF5QlF2cG05M296TDFjNkdVTzNNZzRBQlByLWZGM3hudXZvWkI1aDhXaWtQcjhqSzJWOHFZRUpyNTlUZnNqR1Z6ZjRiOHBEQlJKNnN4OE8tQURDQjRVblhRYm9Jc0N1X0I0Z29uNWpVUkJ5VXdza3JHVnppMDlnVThVR1N0T3owUHhvaHhpM0pFNHZlOTVra0g2VTVleXg0MnVGTjhFNFBHS0lST3JoWHd1OUdXek9SQWc?oc=5",
+      "source": "BFM Bourse",
+      "published": "2026-12-21T14:09:45+00:00",
+      "query": "marchés actions bourse Wall Street"
+     },
+     {
+      "id": "965f7d66d6b9",
+      "title": "Petite journée pour la Bourse de Paris, qui fermera ses portes ce jeudi à 14 heures avant un long week-end pour Noël - Investir Les Echos",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNSVIyaXBWQ2RjemtqUlRpM1pJYXdJQlFNcUl4TXA4bmJQeTJDakdUVVJKOXZYaFdwZTZ0dmVsanFCdktsbUo0RGxaeDI1d0hrcEVKbldDbWs1aXo2MmpjQWcyZVc2YV9Zc0tUeEZxb2xPRV90OFpvLTI0ZGhpSlptb2tHV0xud2J4bl9qcUNJVTNIb0NCMmNHZG93THFuOEpPQnRxZ2ZiU09vVXltbjdGZFVQbEhqWXFmdC1PRnN5NFM5bGJ3N3NXd1FRRFFrSTZHSHo2clhkdUd6ekhtcngtN2pyazdLTXdZVFNHNU00dE84M19MMVdWdU5Nd3JmSU1OTWV1MkVZa21hYWFPaEEyb25ndkM?oc=5",
+      "source": "Investir Les Echos",
+      "published": "2026-12-23T14:55:40+00:00",
+      "query": "CAC 40 bourse Paris"
+     },
+     {
+      "id": "0bb0271cd12f",
+      "title": "Wall Street sans élan après les statistiques économiques américaines - Le Revenu",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWFJ4MU11SHJ2dmY5MkxKazBkTGJXUkdfT282MEtBcjdmeWlJdW82OVlxLXhCQTQtN3J3VjkxRnRQeUtlYjBrSmVWdTliNWg0WmxqSWI3RWdicUZ1dzNWLUl4eThxdEYtUkNyd3J2bEI0WUwtREFwYzVrc00tb0xpOS1ia1BrUDNTakpBek1SZ2tZamhRTlNzQW5xVjF1Um90RDZic3BhemgyS256UURlbW1LVjAwSVV0ZEh3b2VXdThSQmJ4YXB5WkpnRDYwdw?oc=5",
+      "source": "Le Revenu",
+      "published": "2026-12-23T15:20:00+00:00",
+      "query": "marchés actions bourse Wall Street"
+     },
+     {
+      "id": "dbf94a91e52d",
+      "title": "CAC 40: La Bourse de Paris s'inscrit en hausse avant l'inflation PCE aux Etats-Unis - ABC Bourse",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHRXeDVZYmNzUm9jTW16MVZ6UDhwVloyVFpqQmRzeXNWbUowZFVEaXg1R1AzVHhaVTVBa2tpQ0R4Uk9YOVh0T2ZCcGYtWmJiekxXcGlxMHNLMHY1RHY5MGJkd29sS19OQXJadmZwYXZNekxXdWc0T0VKUVdsR2ZNYW1RYjYwUkFMSWFLREs2emE3cGhEVW5sRk91a1gwMkZwVE5fQXFKdkFuQ2Nod2ZpdmRUZkNzWnhZNExaUg?oc=5",
+      "source": "ABC Bourse",
+      "published": "2026-12-23T08:15:02+00:00",
+      "query": "CAC 40 bourse Paris"
+     },
+     {
+      "id": "cff1c9400602",
+      "title": "Rallye de Santa Claus : depuis 20 ans, les Bourses européennes battent Wall Street - Yahoo Finance France",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWVRqX3hzemxBZnJLWjZldy0wdHEzbE12SkpjMEpEUEN3VHJLSXpOQ3hHNmNvVVNKRUVfN0RNeDdNOXJqZHdURVYxc3kzYkktdm1tU3lad1VsekM1Mm5HbzRGSERFQ09TY0xZckxYdkZFNV95bW5sNDg4X0E4aGlwN0VqaGx6dWtLVXNR?oc=5",
+      "source": "Yahoo Finance France",
+      "published": "2026-12-22T10:58:08+00:00",
+      "query": "marchés actions bourse Wall Street"
+     },
+     {
+      "id": "9dfb8c89361a",
+      "title": "CAC40 : Paris repasse les 8.300 points, Safran progresse - Le Revenu",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa291b1MwNVFWRDg3SllaX0NaSUlNTXd4U0xuZ3p2MkV2YlNjTjFjZENxeS1Bb0ZoSGlVd0stRHNrSDhrVjNVVHdNejNZVDhqQl9xdm9TUE1VTHhyaXB3XzhxRGNubUlzOWVxcUN2X241bjZQTF9nbUJWQ2xNbW1kUHlyUGpSTmM1VFBONmtSd3RBNzRsTHItb1J3N3UtOVozU0NaeE9CVnlzU19ZS1hlNmRfQQ?oc=5",
+      "source": "Le Revenu",
+      "published": "2026-12-22T09:04:00+00:00",
+      "query": "CAC 40 bourse Paris"
+     }
+    ],
+    "immobilier": [
+     {
+      "id": "4bd033820aca",
+      "title": "Immobilier à Vitré : des prix inférieurs de 21,1 % au département - Le Revenu",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPN2RUSmJkV2JjLUZXZ1pDdFNmemozX09ESjIwWUdaWHNWc0pKcTB1N3RnbHN5aFBTTkRXdlY5V0V6RHJ0VXFVeE9tZl9majJhdmdNUmZ3b1ZUNXJGczlrVmxEQURRcmJranY0SWRMbGtfVHNCSkhmVkFpejh4SXJSQkh6RS1qbEsyZklkTV96YkN1V1pkZTNGRXBaR3FpT0s1X0hiTEZXdWhRdGpFaXNOTWtxMWt5TXNDNl8tZUhfay14OXNlakxsZkxWMklwYkg4WEpXeg?oc=5",
+      "source": "Le Revenu",
+      "published": "2026-12-24T05:45:00+00:00",
+      "query": "marché immobilier investissement"
+     },
+     {
+      "id": "5b8503bc8687",
+      "title": "Taux immobilier 2026 : Barème, évolution et simulateur - MySweetImmo",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWYW1GWno1aGlfTDJxdHktRk9CUHk3Vi1ibWtSM1gzaGFtZ0hZODUwV09zZ3hydzBwd3I5OFNQeTJnWG9JWElELU1YZ2l5a1I3TXUwOUxlaw?oc=5",
+      "source": "MySweetImmo",
+      "published": "2026-12-24T19:05:08+00:00",
+      "query": "taux crédit immobilier"
+     },
+     {
+      "id": "6eeb18672903",
+      "title": "Immobilier locatif en crise : les investisseurs fuient, mais des opportunités se profilent pour les plus audacieux - Investir Les Echos",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTjJIX3dTTUJSQkNrR25JRjBFMXpGX2N3UlctVmtjZ21SbEZUUWZFV2JNTm9wb3pVdkprUmpHVF96eS1YdkFHek80MVVQdi1UQXNYMDBzR2JZLTI0V1NLOGxRcVNmMTBBa3lNaXFES2Rod0VIdjhid3JwYndWS2w5UWd6czl3YnJXOUdydWt2cTBMYThHX1VYYnoybDVMclQ1SWlfUWtoMExRdXZVZ3JxZUxvRldzYmJVMWJzLWVKOEt5RkRjYks0ckxOZU1PX05GZUYxVDNQZF81NHRYX2RQMWRhZ1lPaHduc1BmQWV2aWNTaDRxNXlPbC03c1cwYlE?oc=5",
+      "source": "Investir Les Echos",
+      "published": "2026-12-01T08:00:00+00:00",
+      "query": "marché immobilier investissement"
+     },
+     {
+      "id": "20efcdd98a26",
+      "title": "Immobilier : la hausse des taux de crédit se poursuit - Le Particulier",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVFNuUklxLTZEZFVCTWJpWWtWTUJLaXV5MmhJckI1cVgyTEtRUHk5VU5zX21NUFVGTTlrUkNFc25wV2lEMWtoRnlUNXY5cGJpazRvREtRcElQaV9UZ0RxNDRSY3JtczBNZURBUExrZlpKd2NwM3BmWVN4c1R3QThsSm1tYmxsTGpoWk5GZ2lHb1lPTFJadGM4ZjUxcVE2akNBYUF0SnZSQWpIeUxIZlhaSkdRNklRQQ?oc=5",
+      "source": "Le Particulier",
+      "published": "2026-12-25T08:00:00+00:00",
+      "query": "taux crédit immobilier"
+     },
+     {
+      "id": "83a43ced2427",
+      "title": "Investissement locatif en 2027 : quelles villes de province pourraient tirer leur épingle du jeu ? - FranceTransactions.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbndHTWU1TGxOV2pLWDRtWGlseWVyY0xOYTJ1TUU1ekZsRmkzQVZKRzNXcnpiTzd5V2RqbmZRVzduRi1fT212ZzhXOHdhUnc0WHVUcVhkbHJYLWhTd1RLa3ZyLU1QVks2UURDeERDcExlWTcyMDhSclhZcEpVdEhFNWZXb2JEWWdiRWZoak1PeVYwT01ZVU1UZVhjSzhHeGtKVzVKbS1JR0lDSjA?oc=5",
+      "source": "FranceTransactions.com",
+      "published": "2026-12-19T08:16:34+00:00",
+      "query": "marché immobilier investissement"
+     },
+     {
+      "id": "b7d353882cc8",
+      "title": "Crédit immobilier : en décembre, les taux passent encore la barre des... - PAP",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSU5HaTVLek9fWXNUb2JHN3F2VnlQQmRYUG9tRXZNdnhhT2xjb1N4MlE1VHh3ZEZ4dUJ5Vmx6b0phWUVqRC1QckIzMEdhSURraXA0SjBNU21qT2d4ODVaXzE0MUhtVWZ4UV9JWEZ2bnFuV3otc3NrQzJnWEpqdnlFUXhPZmdkLUdhMkxza3dkUFFvMkFYVkhEbTVJeEd4ZDVCQ0VSYkx3?oc=5",
+      "source": "PAP",
+      "published": "2026-12-07T08:00:00+00:00",
+      "query": "taux crédit immobilier"
+     },
+     {
+      "id": "b814554b7101",
+      "title": "Investissement locatif : le DPE 2027 pourrait rebattre les cartes du marché locatif - Boursorama",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQclZFd3lMN05rME9GcWNBbFdRT2d2dmk0aXN3TF85QmszVmRaMURwOGowRlZJMDM4dzl2QWd3a3VWZkZmNTdlTElwNzJQdkN6cDVMalZsbldVMUo3SW95N3lsY002bGFpX3ExSFlreEJyVEs2VzRSZXBDUGI0UDFMd1Y0dnNHeC0tY18xSkJnUkRJNDBMbXVxMl9CTkNadDB2QjRkVHBaU0dTTkRHMkZ4QkNOUFJzR3p5Yi1nLVdKRXpva0h5ckUyNW5iRVdkQ2x3aFgzZGVaZU8ybkhfV0h4NlZTQjRqcmc2dEh6SjFVcVBpazVGN1huU2VuRjNGWTg?oc=5",
+      "source": "Boursorama",
+      "published": "2026-12-20T15:30:00+00:00",
+      "query": "marché immobilier investissement"
+     },
+     {
+      "id": "5c7ac8ff3cc5",
+      "title": "Crédit immobilier : les taux continuent de s'envoler - Empruntis",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVTBMaXhSSGMwdmVucEJsNDN0MkRodTRySUpseWpRUl9IczY0eWMyV09ZeUVZLXVldWYza3BwNkxkUzlOV3pFOFhpQzI4ZncxVy1OSG82RzJjZmJxUkxJelBOUTBXekZVc282UlN2MTJNZTJkVFRKbW1Zb2pnSFlYNC04SUh2SEdxZFBpdlpVc3FqdGZoRW5SSncwQVN0TTdpUk9odi15YjVVOHR4?oc=5",
+      "source": "Empruntis",
+      "published": "2026-12-14T08:00:00+00:00",
+      "query": "taux crédit immobilier"
+     }
+    ],
+    "or": [
+     {
+      "id": "e4f1ad1847cd",
+      "title": "Cours de l’or aujourd’hui 3 657 $ : seuls 3 analystes sur 13 anticipent une hausse - FinanceFeeds",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdUE2b3FucmxsdWJWZjg3WjJnbWxyUXJyWmlrQjNZR0M4WmJrdmRwQ1ZLZzhmSEVWaTg3VkNweVhJVkltNk5kVjJxWkVOMnFyZEZ0Ykg1aV9pcm9kdFRTT2h4eFlSaktHbkRJMXpRaFhrNG1RREJrQk8wOFhYdzZGVXdGdi1Xc0ZX?oc=5",
+      "source": "FinanceFeeds",
+      "published": "2026-12-22T08:00:19+00:00",
+      "query": "cours de l'or once"
+     },
+     {
+      "id": "7c1fc5dc6be5",
+      "title": "L’or atteint des sommets - Finance et Investissement",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oYzl4MG50cnJsZmc2RXNMMG9PNE4zdG5LOWdUVEpuQkl6WEFXQWV0UGNrYTdRdHVaZmtPX2R6bzk4TFBvWVZaZUNBZ2liaWxLYjk1Z3lTLWxKS0w1RUpwRTFaaEJwLWxGVzdjcmhqX1RjcjNlOWdoS1FrOS1NQmc?oc=5",
+      "source": "Finance et Investissement",
+      "published": "2026-12-23T12:42:00+00:00",
+      "query": "or valeur refuge investisseurs"
+     },
+     {
+      "id": "9a8acfc6b9d3",
+      "title": "Cours de l'or aujourd'hui (après-midi du 25 décembre) : Inchangé - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YR0txLXMxdVQtakR3MGN4bTYyM24tWGtId2h2WVNfTHQ1SU9mSmUzQUFkbXBDWjVCbmRfb3EtQTROSE50U2pacmFuenBSdnRPdVJ5cWNxRWE0Qzl6TWR6RXYxSTh6bEowbVhiQkJBMzc?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-25T07:23:23+00:00",
+      "query": "cours de l'or once"
+     },
+     {
+      "id": "6e1038618869",
+      "title": "L’or, valeur refuge ou mirage face à un dollar terni par le risque géopolitique ? - Banque de France",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbENiVzZpRl9qM1JRV3pNRWNxNlV0ZGdWczdEcmFvN1o1ZjNXUHNSUF82YVFrd3FGYTZPcXltV1dtcmJYQmUwWXRZWG1oU2lnT3hRVWF6T3VZcDhzUVNaODkwbTFVcUYtZGd4SnM1ZkYzMldNaXA0dWhvenFxeW1ZeW90SWhGWVJKNGFkQzFhanI2NUhrWk9jZlNjNHFEUE5JVU1TWnNiRk5CTW5tSFJ2bzZKaE93SVlsemk2czFhVUszWk9jUHlNeHlRSXRJTmU3ZjNMWmZKdzQ4QVFjTEMzSTFZdw?oc=5",
+      "source": "Banque de France",
+      "published": "2026-12-18T09:10:40+00:00",
+      "query": "or valeur refuge investisseurs"
+     },
+     {
+      "id": "193ad1c63e6d",
+      "title": "Pourquoi le cours de l’or explose en 2026 (et pourquoi il a aussi chuté de 20 %) - Planète Grandes Écoles",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0STRlcjYzWlZxR1NiaDJFUEQ4Z3E1UGh4cG1hS0JnajNMaDg2MTJ2OHE2aHRKb1NHQ3kxc1JvRU03cjEtZTV6czdOOHAyTkMzMWJKY3BuMG9FSjBIRUdzYw?oc=5",
+      "source": "Planète Grandes Écoles",
+      "published": "2026-12-14T08:00:00+00:00",
+      "query": "cours de l'or once"
+     },
+     {
+      "id": "25ec39edb121",
+      "title": "Valeur refuge : faut-il acheter de l'or pour profiter de la baisse ? - Les Echos",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcmNIQ2lKc0pGLVY3VlM3YkRXem1uSDRRRjdzRWNZMmJfNEE4VElfOEZVY2Ezc0wtRk9qMTM5aFhhcFU1dmZ2MzVfdG14VjFLSzJXQkNoeUVxaXdNcjBtNFRzV0hDdThTQnJESmVENnpXTDRaNUFlWTYzWTFOM3ZsQ2Q1QVFYeDVhaUJ2TDNQSXlaUzgxSDllQXRZWko1YktWYjJ5SHF1TEJ4eUpSZDdKcFVmT3U0Q28?oc=5",
+      "source": "Les Echos",
+      "published": "2026-11-23T08:00:00+00:00",
+      "query": "or valeur refuge investisseurs"
+     },
+     {
+      "id": "f64ab8fb2764",
+      "title": "Pourquoi les cours de l'or enregistrent leur pire année depuis 2013 malgré les tensions géopolitiques - Les Echos",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcEp5cjRWc0M3c3FMcEVxRXhSN3l1d2d6YWdIWmZ2QXR0Y2J0RnFEa3FCZWlRNkdBejVLUUZ5NGZfRFdRQXV2Z2pRdFFnYVFtRklmSGJpRzdYYTUtNDR4Qy1zZXF5V1FOdHlwSlh3MGphaHAyZ1N5U0lPR096U0FHeXo1a0Q0RG90dE90bzVNcThhY09hSFFLa1NqcmEzU0dxMWJ2S2gyNnlsd2I1aWdPV3g0dnhIdmoxTnRrRU9KT1BxTHhyVGprTHEzYjlQWlNQOG0wc081bVY4OVhHdE0wOVNZbTJOODdVQjJZakY5SDFYN2YxVjdzVllwYw?oc=5",
+      "source": "Les Echos",
+      "published": "2026-12-09T08:00:00+00:00",
+      "query": "cours de l'or once"
+     },
+     {
+      "id": "c820c32a30ee",
+      "title": "Faut-il acheter de l’or, «valeur refuge» ? Les conseils de l'économiste Marc Touati - Capital.fr",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS2pWZm9iSEIwYVRVWUhSUWFHRHplbkRlWFM4Vm9XVS0yX2NDN0plOGpUT1JpNTlrVXB6S3pkdWZ4VG9RRFVWb0lVLUpqLWFRektkbGZHS2kxWGdVYUQta3Y2Q2dlSjduT2JYX3hjX0YzNkRNM2RrTnhxeXdjdW1tYzNmejVkM2J0RzNwU1RCTGUzc1N0UW5mdjBxMkM4YTNPVjR1d2p2LTAtS1ZmSVFnU2YtNG1CbzNUNzY4Z2R3?oc=5",
+      "source": "Capital.fr",
+      "published": "2026-10-16T07:00:00+00:00",
+      "query": "or valeur refuge investisseurs"
+     }
+    ],
+    "crypto": [
+     {
+      "id": "dd14442e0461",
+      "title": "Le cours de Bitcoin repasse les 50 000 dollars lors du rallye de Noël attendu : 56 000 dollars en vue ? - Yahoo Finance France",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORjlWZjI4ckV3dHIzUDlrTmpWSFlsOFROcWVSWEg3VXRkejl2TlhjQnZlOFh2ZHJUdmdZR3czR0Y0QTZuOURaVGpBR3lwWjBUM1M3WXhqWG8xbnA1ak5kWm1RWE1TYUlZelF0OHllTVBwaVhuVGl3U28zdUVOR3hrU21VVlVId0NtQk1n?oc=5",
+      "source": "Yahoo Finance France",
+      "published": "2026-12-25T07:59:17+00:00",
+      "query": "bitcoin cours marché"
+     },
+     {
+      "id": "bac7dcaf97c1",
+      "title": "Comment continuer à investir dans le secteur des cryptomonnaies alors que la réglementation se durcit - ABC Bourse",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLWFwOXRsdDJwQ3RvbEFiak9BRHk2M0F0ZEZtTlhJY3B0SDQtLVR2b2NSdF9KMEI2WUdYUENhWmxtZTlkZG5WOFNKZUp5LXMzd2Z3eHhhNTV3bTlqZTBVLXljUHh3VHd5azBUUUNxeklpV0UxUjY0MWxCUjd0b0lCNTJ1OUoyWWNabngyVUpnQ3VkcGl2MnpRYlRLaXJ2NFVOenRkQTNIUDgyNUhXZmtEOGhtZ0c0SWRDcVV5ck53?oc=5",
+      "source": "ABC Bourse",
+      "published": "2026-12-03T08:00:00+00:00",
+      "query": "cryptomonnaies régulation investissement"
+     },
+     {
+      "id": "87e74d241cd4",
+      "title": "Cours du BTC : le bitcoin bondit au-dessus de 50 000 dollars dans un rallye de Noël - CoinDesk",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVU9yY3ctNGdEa1FNRzlROFhDWHBPTXhQaXJ1MEw5QVpfTk13LXRfNDhsQkFJdzRyTUpKZG9pQ3JYOEg4bGpZZ19XZjZYSEdQYWtpeTRjRVhnczUzbGk5Ri0zcXFqX1l3MElHZElOWlNSVi1wN2h5NGpxNzBjdjMtQzdpZFRQUkJNNkptZ2VWdXY3c0J5V3RQVmN0c0FMLVhPX25ST2Rlblg0b1pfc0JvR1NnVVVZQQ?oc=5",
+      "source": "CoinDesk",
+      "published": "2026-12-25T06:12:21+00:00",
+      "query": "bitcoin cours marché"
+     },
+     {
+      "id": "bb6d5f115e91",
+      "title": "Entrée en application du règlement européen MiCA : quelles conséquences pour les détenteurs de cryptos - Autorité des marchés financiers (AMF)",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPQk9DTTBKbDQxTFZsZnRxeDVocmRyS2xRWnBIMVN1N0stdHBiRHk0d01BUi1Db2J1MFVLeFNqcVVvSjRjVUNzTExzdVY1U2s3ekQ4X0ZoZi1WXzk0dDFad0w2VFdFXy1Ia0NHR21Rb1hSQlFKS1d6d2tyRk5DbjBoNEJ4WmwySm5odjRpUmhVdVpMeGdIcDFBX2Y5ZF9aMjVnR3BUTXl5OTlFR3lxT2paY1htYkV6NC13Yi1GZlFDWmpKbU54aFM1ckRsN3lOUzExTnBNblVfT3VrUXZrZ1E0YnZYb1Vyejd4ZVlyQ0NrVDVnNHhYQUhuZk1mVmx5ODJoUVhsUg?oc=5",
+      "source": "Autorité des marchés financiers (AMF)",
+      "published": "2026-07-27T07:00:00+00:00",
+      "query": "cryptomonnaies régulation investissement"
+     },
+     {
+      "id": "300a41ac35b8",
+      "title": "Marché crypto du 25 décembre 2026 : le bitcoin rebondit - CryptoTicker.io",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBua00ydlByT2RMcWk2QkJxWlJ6MXNrWl8wNjM3S3M3clhjVTFyT3RXQV9wZ3E2QkJqOWpjdWFBS3EwUHpXTDVhS3lRV0taSWJJMXBKd1FveDVOWEtJTXJpUExWeUswZ2QwWnc?oc=5",
+      "source": "CryptoTicker.io",
+      "published": "2026-12-25T11:16:51+00:00",
+      "query": "bitcoin cours marché"
+     },
+     {
+      "id": "06f59e8cd958",
+      "title": "Hong Kong adopte un allégement fiscal pour les cryptomonnaies afin d’attirer les fonds et les family offices - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zNmZNMDlLcWkzWlotWklWWnRhUlVjVWZjNnhPTUJsdHZDRml3al8yeGRGYzZSOG1kZHBEckhWQ3dwYnV4cW5OUDRyeThJc0RRWHBfVmU3dTJWOU53V1BON1F2VlpTM3VOWkRQakhKTQ?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-09T08:00:00+00:00",
+      "query": "cryptomonnaies régulation investissement"
+     },
+     {
+      "id": "d178e5498900",
+      "title": "Le cours de Bitcoin repasse la barre des 50 000 dollars lors du rallye de Noël : 56 000 dollars en ligne de mire ? - BeInCrypto",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oUkc4YWxKOEptOGQyd1E3Um91UjFQX3EtSjNDYk9uU2ZaX3pNaHc4WV9RSS1yX09SMjVLMnJpVzA4ZDYwTnYwU2V6MzlJSFBXTGdjVzhFUTZFaDMzTkxLV3kzb2FKQU44?oc=5",
+      "source": "BeInCrypto",
+      "published": "2026-12-25T07:59:00+00:00",
+      "query": "bitcoin cours marché"
+     },
+     {
+      "id": "0b29df2b2b51",
+      "title": "Le préjudice est estimé à 48 millions d'euros: une vaste escroquerie à l'investissement en cryptomonnaies démantelée à Chypre, 2.600 victimes identifiées en Europe (dont 600 en France) - BFM",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPb1Y1dmhZVzhQTlRBY2t2ZWZxdFZRbmVGQTRSeVF4Xzg4QjBHVFFjaGh5eFNVY2JqRC16T0Q3X3Q0bnI5TzZwbFhBN1JkMlhzeFFVdHItZGNQLVBMZGNEMmlCTm9uWHVaTEU3S1JrdFE0LUMwZXBVczJPZXZvckN0NEtoME52Y2ZNYl9PdDNEbEFiV0NiaE8xZy0zWTdXbi1WWUg1UFpyQUo0T1RraFAtRWVqcjFxZEFKN2s2eHJha2ZxR1pNcG5aZDgyOE1RYmhqRlFrS2xYOTA0Y3pzempTNUEwRWk4eVlsNDR3SUx6MkFVbVc0RENqYi1NdEY2NzhheWFiREluZGZRcEFmbWdScTlvY3FZNlZ2dEM2d0x4bU1Ta1RhYWd4YzROSElyRkhGd0h6TWc3RWM5OTg2RjkyU1N6Z2hVZFRHamFfdUhscw?oc=5",
+      "source": "BFM",
+      "published": "2026-12-14T08:00:00+00:00",
+      "query": "cryptomonnaies régulation investissement"
+     }
+    ]
+   }
+  },
+  {
    "date": "2026-12-24",
    "updated_at": "2026-12-24T12:43:22+00:00",
    "markets": [
